@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "gothic_arachne:block/arachne_altar_top",
+    "bottom": "gothic_arachne:block/arachne_altar_side",
+    "side": "gothic_arachne:block/arachne_altar_side"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "gothic_arachne:item/venom_web_blade"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AEA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:arrow"
+    },
+    "E": {
+      "item": "gothic_arachne:compressed_spider_eye"
+    }
+  },
+  "result": {
+    "item": "gothic_arachne:anti_heal_arrow",
+    "count": 8
+  }
+}

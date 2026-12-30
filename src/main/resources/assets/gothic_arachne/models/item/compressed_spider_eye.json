@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gothic_arachne:item/compressed_spider_eye"
+  }
+}

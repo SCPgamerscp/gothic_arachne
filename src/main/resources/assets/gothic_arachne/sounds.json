@@ -1,0 +1,83 @@
+{
+  "climb": {
+    "subtitle": "subtitles.gothic_arachne.climb",
+    "sounds": [
+      {
+        "name": "gothic_arachne:climb",
+        "stream": false
+      }
+    ]
+  },
+  "crystal": {
+    "subtitle": "subtitles.gothic_arachne.crystal",
+    "sounds": [
+      {
+        "name": "gothic_arachne:crystal",
+        "stream": false
+      }
+    ]
+  },
+  "dash": {
+    "subtitle": "subtitles.gothic_arachne.dash",
+    "sounds": [
+      {
+        "name": "gothic_arachne:dash",
+        "stream": false
+      }
+    ]
+  },
+  "enemy_die": {
+    "subtitle": "subtitles.gothic_arachne.enemy_die",
+    "sounds": [
+      {
+        "name": "gothic_arachne:enemy_die",
+        "stream": false
+      }
+    ]
+  },
+  "gothic_bgm": {
+    "subtitle": "subtitles.gothic_arachne.gothic_bgm",
+    "sounds": [
+      {
+        "name": "gothic_arachne:gothic_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "hit": {
+    "subtitle": "subtitles.gothic_arachne.hit",
+    "sounds": [
+      {
+        "name": "gothic_arachne:hit",
+        "stream": false
+      }
+    ]
+  },
+  "slash": {
+    "subtitle": "subtitles.gothic_arachne.slash",
+    "sounds": [
+      {
+        "name": "gothic_arachne:slash",
+        "stream": false
+      }
+    ]
+  },
+  "ui_click": {
+    "subtitle": "subtitles.gothic_arachne.ui_click",
+    "sounds": [
+      {
+        "name": "gothic_arachne:ui_click",
+        "stream": false
+      }
+    ]
+  },
+  "web_place": {
+    "subtitle": "subtitles.gothic_arachne.web_place",
+    "sounds": [
+      {
+        "name": "gothic_arachne:web_place",
+        "stream": false
+      }
+    ]
+  }
+}
